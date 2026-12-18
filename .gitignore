@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+frontend/dist/
+database/*.db
+database/*.tamper_backup.json
+storage/objects/*
+!storage/objects/.gitkeep
